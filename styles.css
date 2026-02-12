@@ -1,0 +1,16 @@
+body{background-color: darkblue;}
+p{background-color: beige;
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+font-size: 30px;
+border-top: 100;
+border-bottom: 100;
+border-left: 30;
+border-right: 30;
+border-style: dotted;
+border-color: black;
+border-radius: 5px;
+margin-top: 100px;
+margin-bottom: 100px;
+margin-right: 150px;
+margin-left: 80px;
+}
