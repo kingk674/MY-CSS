@@ -14,3 +14,9 @@ margin-bottom: 100px;
 margin-right: 150px;
 margin-left: 80px;
 }
+
+div{padding-top: 50px;
+padding-bottom: 50px;
+padding-right: 80px;
+padding-left: 30;
+background-color: aqua;}
